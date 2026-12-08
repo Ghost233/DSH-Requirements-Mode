@@ -1,6 +1,6 @@
-# DSH 需求定义
+# DSH 需求定义技能
 
-「需求定义」是 DeepSeek Harness 的会话预设。它把讨论逐级细化成规格、工单、模块变更和验收文件，供其他线程接手开发。
+在普通 DSH 会话中使用这些技能，把讨论逐级细化成规格、工单、模块变更、上下游协议和验收文件，供其他线程接手开发。
 
 ## 安装与使用
 
@@ -10,7 +10,7 @@
    https://github.com/Ghost233/DSH-Requirements-Mode/releases/latest/download/dsh-requirements-mode.tgz
    ```
 
-2. 打开新会话，选择「需求定义」预设。开始时提供场景或已有规格与工单。已有产物可直接作为下一层的输入。
+2. 在普通会话中调用 [`/requirements-definition`](skills/requirements-definition/SKILL.md)，提供场景或已有的讨论、规格与工单。已有产物可直接作为下一层的输入。
 
 ## 从讨论到交接
 
@@ -25,6 +25,8 @@
 
 前三项来自 Matt 技能包，由用户显式调用。已有讨论、规格或工单时，可直接进入尚未完成的阶段。插件随包提供后三项，普通会话也可按名称调用。
 
+`/requirements-definition` 是本流程的统一入口，会根据已有材料衔接后续定义技能。
+
 沿用项目现有文档目录。没有约定时，按 `to-tickets` 的本地约定使用 `.scratch/<feature>/`。在同一 feature 目录保存讨论结论、规格与工单的文件或引用，补上 `modules/README.md`、各模块定义和 `acceptance.md`。开发线程从模块索引找到工单、上下游契约和测试方案。
 
 例如，用户信息可以按职责拆成用户基础信息、用户验证、二次认证和用户扩展信息。各模块的字段和交互由项目需求与现有契约确定。
@@ -35,4 +37,6 @@
 
 ## 兼容性
 
-预设基于 DSH `0.2.3-alpha.4` 的内置 PTC 预设，沿用其插件配置。技能由 DSH 文件系统技能提供器在当前 profile 注册。升级 DSH 时应对照新版 PTC 预设检查并同步适用的配置变化。上游许可见 [LICENSE.upstream](LICENSE.upstream)。
+技能由 DSH 文件系统技能提供器在当前 profile 注册，适用于普通会话。安装本版本后，之前选择过「需求定义」预设的历史会话可能无法在重新启动后继续；若需要恢复，可暂时安装旧版 `v0.1.1` 以访问该会话。
+
+上游许可见 [LICENSE.upstream](LICENSE.upstream)。

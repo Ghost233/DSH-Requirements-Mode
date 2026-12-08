@@ -1,7 +1,7 @@
 {
   "name": "dsh-requirements-mode",
-  "version": "0.1.1",
-  "description": "DSH preset and skills for defining requirements, documenting module changes, and preparing development handoffs",
+  "version": "0.1.2",
+  "description": "DSH skills for refining requirements, module contracts, and development handoffs",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Ghost233/DSH-Requirements-Mode.git"
