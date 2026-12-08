@@ -1,0 +1,29 @@
+{
+  "name": "dsh-requirements-mode",
+  "version": "0.1.0",
+  "description": "DSH agent preset for defining module responsibilities, contracts, and tests",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ghost233/DSH-Requirements-Mode.git"
+  },
+  "engines": {
+    "dsh": "^0.2.3-alpha.4"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.svg",
+    "LICENSE.upstream",
+    "locale/*.json",
+    "skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
