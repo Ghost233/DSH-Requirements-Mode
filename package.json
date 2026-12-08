@@ -1,7 +1,7 @@
 {
   "name": "dsh-requirements-mode",
-  "version": "0.1.0",
-  "description": "DSH agent preset for defining module responsibilities, contracts, and tests",
+  "version": "0.1.1",
+  "description": "DSH preset and skills for defining requirements, documenting module changes, and preparing development handoffs",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Ghost233/DSH-Requirements-Mode.git"

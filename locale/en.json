@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Requirements definition",
-    "description": "Select the Requirements definition agent preset (需求定义) in a new session to specify module responsibilities, interface contracts, and automated tests."
+    "description": "Refine discussions into specifications, tickets, module changes, interface contracts, and acceptance plans for a separate development session."
   }
 }
