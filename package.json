@@ -1,13 +1,10 @@
 {
   "name": "dsh-requirements-mode",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "DSH skills for refining requirements, module contracts, and development handoffs",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Ghost233/DSH-Requirements-Mode.git"
-  },
-  "engines": {
-    "dsh": "^0.2.3-alpha.4"
   },
   "exports": {
     "./package.json": "./package.json",
