@@ -1,6 +1,6 @@
 {
   "name": "dsh-requirements-mode",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "DSH skills for refining requirements, module contracts, and development handoffs",
   "repository": {
     "type": "git",

@@ -36,10 +36,10 @@
 仓库根目录的 `plugin.json` 使其可作为 Antigravity 插件安装，4 个技能与 DSH 版相同：
 
 ```sh
-agy plugin install ./DSH-Requirements-Mode
+./scripts/install-antigravity.sh
 ```
 
-安装后在会话中调用 `requirements-definition`。`grill-with-docs`、`to-spec`、`to-tickets` 来自 `mattpocock-skills-zh` 插件，需一并安装。
+安装后在会话中调用 `requirements-definition`。脚本只打包 `plugin.json`、图标、许可、README 和技能，不会把 `.git`、`.agents`、`.ghswitch` 或 DSH 配置文件带入插件目录；加 `--check-only` 只校验不安装。`grill-with-docs`、`to-spec`、`to-tickets` 来自 `mattpocock-skills-zh` 插件，需一并安装。
 
 ## 发布
 
