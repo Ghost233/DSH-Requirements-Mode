@@ -31,6 +31,16 @@
 
 例如，用户信息可以按职责拆成用户基础信息、用户验证、二次认证和用户扩展信息。各模块的字段和交互由项目需求与现有契约确定。
 
+## 在 Antigravity 中使用
+
+仓库根目录的 `plugin.json` 使其可作为 Antigravity 插件安装，4 个技能与 DSH 版相同：
+
+```sh
+agy plugin install ./DSH-Requirements-Mode
+```
+
+安装后在会话中调用 `requirements-definition`。`grill-with-docs`、`to-spec`、`to-tickets` 来自 `mattpocock-skills-zh` 插件，需一并安装。
+
 ## 发布
 
 维护者在仓库工作区调用 `/deploy-release`。该技能位于 `.agents/skills/deploy-release/`，覆盖版本递增、打包、GitHub Release 和安装验收。

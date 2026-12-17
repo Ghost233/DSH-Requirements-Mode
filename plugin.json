@@ -1,0 +1,15 @@
+{
+  "name": "dsh-requirements-mode",
+  "displayName": "需求定义与交接",
+  "version": "0.1.4",
+  "description": "将讨论、规格和工单逐级细化为模块变更、上下游协议与验收交接文件的 Antigravity / DSH 技能包。",
+  "logo": "icon.svg",
+  "author": { "name": "Ghost233", "url": "https://github.com/Ghost233" },
+  "homepage": "https://github.com/Ghost233/DSH-Requirements-Mode",
+  "repository": { "type": "git", "url": "https://github.com/Ghost233/DSH-Requirements-Mode" },
+  "suggestedPrompts": [
+    "用 requirements-definition 把这个需求细化成可交接的定义文件",
+    "为这批工单定义模块变更和上下游协议",
+    "检查需求定义的交接材料是否完整"
+  ]
+}
